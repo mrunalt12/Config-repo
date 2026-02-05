@@ -1,7 +1,8 @@
-globle:
+global:
   message: Welcome to Globle microservice environment
 logging:
-  level: INFO
+  level: 
+    root: INFO
 management:
   endpoint:
     web:
