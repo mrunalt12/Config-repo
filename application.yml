@@ -1,0 +1,12 @@
+globle:
+  message: Welcome to Globle microservice environment
+logging:
+  level: INFO
+management:
+  endpoint:
+    web:
+      exposure:
+        include: health,info
+endpoint:
+  health:
+    show-details: always
